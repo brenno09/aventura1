@@ -18,4 +18,18 @@ button.addEventLister('click',function()  {
 });
 });
 
-PageRevealEvent('passo')-
+// reinicia o jogo ao clicar no botão de reinicio
+if (reiniciarBnt) {
+    reiniciarBnt.addEventLister('click',() => { 
+        const atual= Document.querySelector('.ativo');
+        atual.classList.remove('ativo');
+        document.getElementById('passo-0').classList.add('ativo');
+
+    });
+
+
+    document.getAnimations
+    atual.addEventLister('proximo passo');
+    ('reiniciar')=> ('passo-0');
+    // reiniciar o jogo ao clicar no botão de reinicio agora
+    if('proximoPasso')
