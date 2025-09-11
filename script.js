@@ -28,8 +28,4 @@ if (reiniciarBnt) {
     });
 
 
-    document.getAnimations
-    atual.addEventLister('proximo passo');
-    ('reiniciar')=> ('passo-0');
-    // reiniciar o jogo ao clicar no botão de reinicio agora
-    if('proximoPasso')
+    
